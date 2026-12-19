@@ -161,3 +161,32 @@ Future Enhancements
 License
 
 MIT License
+## AI-Assisted Development – Code0
+
+Code0 VS Code Extension was used during the development
+of JobTrack to assist with development and debugging.
+
+### Development Activities
+
+1. Project Understanding
+   - Used Code0 to understand the project structure.
+   - Independently verified the existing frontend and backend files.
+
+2. Frontend Development
+   - Used Code0 to assist with React component development.
+   - Verified the application by running the frontend.
+
+3. Backend API Development
+   - Used Code0 to assist with REST API implementation.
+   - Independently tested API endpoints.
+
+4. Database Integration
+   - Used Code0 to assist with MongoDB integration.
+   - Verified database connectivity and data persistence.
+
+5. Debugging and Validation
+   - Used Code0 to assist with identifying development errors.
+   - Tested the application and verified the fixes.
+
+Note: The activities above should be retained only where they
+accurately describe your actual Code0 usage.
